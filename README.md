@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Netaniel 👋
 
-<!--
-**netanielb/netanielb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps Engineer based in Ashdod, Israel, with 4 years at Align Technology
+on the automation team.
 
-Here are some ideas to get you started:
+- 🔧 I build and maintain Jenkins CI and test-automation pipelines
+  (4 CI + 3 test-automation) supporting 4–5 teams
+- 🤖 Ansible playbooks that prepare test-farm machines end to end,
+  through to labeled Jenkins agents
+- 🐍 Python automation — including a FinOps script that finds untagged
+  AWS ECS services and tags them after review
+- ☁️ Working exposure to AWS (ECS, EC2, S3, IAM) and PostgreSQL
+- 🧠 I work a lot with AI tools (mainly Claude) for pipelines, scripts
+  and debugging
+- 🌱 Currently learning: Docker → Kubernetes → Terraform → monitoring,
+  through one portfolio project I'll be building here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 netaniel243@gmail.com
